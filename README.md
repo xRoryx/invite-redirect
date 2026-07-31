@@ -3,10 +3,10 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="refresh" content="0; url=https://discord.gg/Jh3JmXEm">
+  <meta http-equiv="refresh" content="0; url=https://discord.gg/realest">
   <title>Redirecting...</title>
 </head>
 <body>
-  <p>If you are not redirected, <a href="https://discord.gg/Jh3JmXEm">click here</a>.</p>
+  <p>If you are not redirected, <a href="https://discord.gg/realest">click here</a>.</p>
 </body>
 </html>
